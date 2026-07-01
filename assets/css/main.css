@@ -4998,16 +4998,19 @@ p {
   padding: 15px;
   overflow-y: auto; /* Enable vertical scrolling */
   height: 100%;
-  align-content: start; /* Align items to top to prevent empty space */
+  align-content: start; /* Align rows to top */
+  align-items: start; /* Prevent cells from stretching to fill row height */
 }
 
 /* Video Styles */
 .scroll-area video {
   width: 100%;
-  object-fit: contain; /* Ensure videos fit without distortion */
-  border-radius: 10px; /* Rounded corners for videos */
+  aspect-ratio: 9 / 16; /* Fixed aspect ratio so cells never resize */
+  object-fit: contain; /* Fit video within fixed cell, no distortion */
+  background: #000; /* Black background behind letterboxed videos */
+  border-radius: 10px;
   display: block;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
 /* Image Styles */
@@ -5054,10 +5057,10 @@ p {
     border-radius: 0; /* Full-screen design for very small screens */
   }
 
-  /* .scroll-area {
-    grid-template-columns: repeat(auto-fit, minmax(300px, 3fr));
+  .scroll-area {
+    grid-template-columns: 1fr; /* Single column on very small screens */
     gap: 5px;
-  } */
+  }
 }
 
 /* Close Button */
@@ -5070,9 +5073,11 @@ p {
   color: #fff;
 }
 .popup_video{
-  width: 100% !important;
-  height: auto !important;
-  display: block !important;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  object-fit: contain;
+  background: #000;
+  display: block;
 }
 .vd{
 

@@ -90,8 +90,8 @@ document.querySelectorAll('.pro[data-videos]').forEach((item) => {
                 if (isManualOverride && index === manualVideoIndex) {
                     isManualOverride = false;
                     manualVideoIndex = -1;
-                    // Resume auto-queue from where it left off
-                    codePlay(autoQueueIndex);
+                    // Resume auto-queue (deferred to avoid browser play() rejection)
+                    setTimeout(() => codePlay(autoQueueIndex), 50);
                 }
             });
 
@@ -101,12 +101,12 @@ document.querySelectorAll('.pro[data-videos]').forEach((item) => {
                     // Manual video finished — go back to auto-queue
                     isManualOverride = false;
                     manualVideoIndex = -1;
-                    codePlay(autoQueueIndex);
+                    setTimeout(() => codePlay(autoQueueIndex), 50);
                 } else if (!isManualOverride && index === autoQueueIndex) {
                     // Auto-queue video finished — advance to next
                     autoQueueIndex++;
                     if (autoQueueIndex < videoElements.length) {
-                        codePlay(autoQueueIndex);
+                        setTimeout(() => codePlay(autoQueueIndex), 50);
                     }
                 }
             });
