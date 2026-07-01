@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>StackOverflow</title>
+ <style>
+   body { font-family: Arial, sans-serif; margin: 0; }
+   
+   header {
+     background-color: #f48024; 
+     color: white; 
+     display: flex; 
+     justify-content: space-between; 
+     align-items: center; 
+     padding: 10px;
+   }
+   
+   .branding { font-size: 1.5rem; font-weight: bold; }
+   
+   nav { 
+     background-color: #232629; 
+     color: white; 
+     padding: 10px; 
+   }
+   
+   nav a { 
+     color: white; 
+     text-decoration: none; 
+     margin: 0 10px; 
+   }
+   
+   .main-content { 
+     display: flex; 
+     padding: 20px; 
+   }
+   
+   .question-feed { flex: 3; }
+   
+   .question-list { 
+     list-style-type: none; 
+     padding: 0; 
+   }
+   
+   .question-list li { 
+     border-bottom: 1px solid #ccc; 
+     padding: 10px 0; 
+   }
+   
+   .sidebar { 
+     flex: 1; 
+     background-color: #f6f6f6; 
+     padding: 20px; 
+   }
+   
+   .pagination { 
+     text-align: center; 
+     margin-top: 20px; 
+   }
+   
+   .pagination a { 
+     display: inline-block; 
+     padding: 5px 10px; 
+     background-color: #f48024; 
+     color: white; 
+     text-decoration: none; 
+     margin: 0 5px; 
+   }
+ </style>
+</head>
+<body>
+ <header>
+   <div class="branding">StackOverflow</div>
+   <div class="user-profile">
+     <img src="/avatar.png" alt="User Profile" width="30" height="30">
+     <span>BHAVYA CHAUDHARI</span>
+   </div>
+ </header>
+ <nav>
+   <a href="#">Home</a>
+   <a href="#">Questions</a>
+   <a href="#">Tags</a>
+   <a href="#">Users</a>
+ </nav>
+ <div class="main-content">
+   <div class="question-feed">
+     <ul class="question-list">
+       <li>
+         <h3><a href="#">How do I create a responsive layout with CSS?</a></h3>
+         <p>I'm trying to create a website with a responsive layout, but I'm not sure how to approach it. Any tips?</p>
+       </li>
+       <li>
+         <h3><a href="#">What is the difference between let and var in JavaScript?</a></h3>
+         <p>I'm new to JavaScript and I'm trying to understand the differences between let and var. Can someone explain?</p>
+       </li>
+       <li>
+         <h3><a href="#">How do I debug a Python script?</a></h3>
+         <p>I'm having trouble with a Python script and I need to debug it. What are some good debugging techniques?</p>
+       </li>
+     </ul>
+     <div class="pagination">
+       <a href="#">1</a>
+       <a href="#">2</a>
+       <a href="#">3</a>
+       <a href="#">Next</a>
+     </div>
+   </div>
+   <div class="sidebar">
+     <h3>Quick Stats</h3>
+     <ul>
+       <li>Reputation: 1</li>
+       <li>Autobiographer - 0/1</li>
+     </ul>
+     <h3>Watched tags</h3>
+     <p>You're not watching any tags yet!</p>
+     <p>Customize your content by watching tags.</p>
+     <h3>The Overflow Blog</h3>
+     <ul>
+       <li>Why all developers should adopt a safety-critical mindset</li>
+       <li>WBI#3: Can good team dynamics make Agile obsolete?</li>
+     </ul>
+     <h3>Featured on Meta</h3>
+     <ul>
+       <li>Upcoming Experiment for Commenting</li>
+       <li>Voting experiment to encourage people who rarely vote to upvote</li>
+       <li>Results and next steps for the Question Assistant experiment in Staging Ground</li>
+     </ul>
+     <h3>Hot Meta Posts</h3>
+   </div>
+ </div>
+</body>
+</html>

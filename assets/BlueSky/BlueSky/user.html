@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stack Overflow User Profile</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f8f9f9;
+      color: #232629;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    header {
+      background-color: #ffffff;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      padding: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .profile-image {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background-color: #e1e4e8;
+    }
+
+    .main-content {
+      display: grid;
+      grid-template-columns: 1fr 3fr;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .sidebar {
+      background-color: #ffffff;
+      border-radius: 4px;
+      padding: 20px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+
+    .content-area {
+      background-color: #ffffff;
+      border-radius: 4px;
+      padding: 20px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+
+    .badges, .impact, .answers, .tags, .badges-section {
+      margin-top: 20px;
+    }
+
+    .badges img, .impact img {
+      width: 24px;
+      height: 24px;
+      margin-right: 5px;
+    }
+
+    a {
+      color: #0074cc;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-content">
+      <div class="profile-image"></div>
+      <div>
+        <h2>BHAVYA CHAUDHARI</h2>
+        <p>Member for 8 months</p>
+      </div>
+      <div>
+        <p>Last seen this week</p>
+        <p>Visited 17 days, 1 consecutive</p>
+      </div>
+    </div>
+  </header>
+
+  <div class="container main-content">
+    <div class="sidebar">
+      <h3>LABS</h3>
+      <ul>
+        <li>Discussions</li>
+      </ul>
+      <h3>COLLECTIVES</h3>
+      <p>Communities for your favorite technologies.</p>
+      <p>Explore all Collectives</p>
+    </div>
+
+    <div class="content-area">
+      <h1>BHAVYA CHAUDHARI</h1>
+      <p>Reputation is how the community thanks you</p>
+      <p>When users upvote your helpful posts, you'll earn reputation and unlock new privileges.</p>
+      <p>Learn more about <a href="#">reputation</a> and <a href="#">privileges</a>.</p>
+
+      <div class="badges">
+        <img src="https://cdn.sstatic.net/Img/badges/beta.svg" alt="Newest Badge">
+        <span>Newest</span>
+        <img src="https://cdn.sstatic.net/Img/badges/autobiographer.svg" alt="Autobiographer Badge">
+        <span>Autobiographer</span>
+      </div>
+
+      <div class="impact">
+        <img src="https://cdn.sstatic.net/Img/lock.svg" alt="Lock Icon">
+        <span>1/15 - unlock flags</span>
+        <img src="https://cdn.sstatic.net/Img/lock.svg" alt="Lock Icon">
+        <span>1/15 - unlock voting</span>
+      </div>
+
+      <div class="answers">
+        <h2>Answers</h2>
+        <p>You have not answered any questions</p>
+      </div>
+
+      <div class="tags">
+        <h2>Tags</h2>
+        <p>You have not participated in any tags</p>
+      </div>
+
+      <div class="badges-section">
+        <h2>Badges</h2>
+        <img src="https://cdn.sstatic.net/Img/badges/analytical.svg" alt="Badge">
+      </div>
+    </div>
+  </div>
+</body>
+</html>

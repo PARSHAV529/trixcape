@@ -1,0 +1,139 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Global styles */
+  body {
+    background-color: #f6f6f6;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  /* Header styles */
+  header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+  }
+  
+  .header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  /* Main content styles */
+  .main-content {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-gap: 20px;
+    margin-top: 20px;
+  }
+  
+  .sidebar {
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+  }
+  
+  .sidebar h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  
+  .sidebar ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .sidebar li {
+    margin-bottom: 5px;
+  }
+  
+  .content-area {
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+  }
+  
+  .content-area h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  
+  .content-area p {
+    margin-bottom: 10px;
+  }
+  
+  .question-info {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  
+  .question-info img {
+    margin-right: 10px;
+  }
+  
+  .question-info span {
+    font-size: 14px;
+    color: #666666;
+  }
+  
+  .question-tags span {
+    background-color: #f2f2f2;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    margin-right: 4px;
+  }
+  
+  .question-author {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: #666666;
+  }
+  
+  .question-author img {
+    margin-right: 8px;
+  }
+  
+  .blog-posts,
+  .featured-meta,
+  .hot-posts {
+    background-color: #f9f9f9;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .blog-posts h3,
+  .featured-meta h3,
+  .hot-posts h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  
+  .blog-posts ul,
+  .featured-meta ul,
+  .hot-posts ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .blog-posts li,
+  .featured-meta li,
+  .hot-posts li {
+    margin-bottom: 10px;
+  }
